@@ -1,0 +1,13 @@
+/* index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic styling for dark mode transition, if desired */
+body {
+    @apply bg-gray-100 text-gray-900 transition-colors duration-300;
+}
+
+    body.dark {
+        @apply bg-gray-900 text-gray-100;
+    }
